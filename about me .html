@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+
+  <!-- IMPORTANT: Responsive banata hai -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>About Me - MusicZento</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      min-height: 100vh;
+      background: linear-gradient(135deg, #020617, #0f172a, #020617);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      font-family: 'Poppins', sans-serif;
+      color: white;
+      padding: 16px;
+    }
+
+    .card {
+      width: 100%;
+      max-width: 360px; /* PC & Tablet */
+      background: rgba(30, 41, 59, 0.85);
+      border-radius: 22px;
+      padding: 28px 22px;
+      text-align: center;
+      backdrop-filter: blur(12px);
+      box-shadow: 0 0 45px rgba(56, 189, 248, 0.3);
+      transition: 0.4s ease;
+      animation: fadeIn 1s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-10px);
+      box-shadow: 0 0 65px rgba(56, 189, 248, 0.6);
+    }
+
+    h1 {
+      font-size: clamp(22px, 4vw, 26px); /* auto size */
+      background: linear-gradient(90deg, #38bdf8, #22c55e);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      margin-bottom: 8px;
+    }
+
+    .tag {
+      font-size: clamp(13px, 3vw, 14px);
+      color: #cbd5f5;
+      margin-bottom: 18px;
+    }
+
+    ul {
+      list-style: none;
+    }
+
+    ul li {
+      margin: 10px 0;
+      padding: 10px;
+      border-radius: 12px;
+      background: rgba(255, 255, 255, 0.06);
+      font-size: clamp(14px, 3.5vw, 15px);
+      transition: 0.3s;
+    }
+
+    ul li:hover {
+      background: rgba(56, 189, 248, 0.25);
+    }
+
+    .footer {
+      margin-top: 18px;
+      font-size: 12px;
+      opacity: 0.7;
+    }
+
+    @keyframes fadeIn {
+      from {
+        opacity: 0;
+        transform: scale(0.9);
+      }
+      to {
+        opacity: 1;
+        transform: scale(1);
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="card">
+    <h1>👋 Hi, I'm MusicZento</h1>
+    <div class="tag">Gamer • designer • thumbnail artist </div>  
+
+    <ul>
+      <li>🎮 Minecraft Server Developer</li>
+      <li>👑 Discord Server Owner</li>
+      <li>💻 Learning New Skills</li>
+    </ul>
+
+    <div class="footer">
+      Made with ❤️ by MusicZento
+    </div>
+  </div>
+
+</body>
+</html>
